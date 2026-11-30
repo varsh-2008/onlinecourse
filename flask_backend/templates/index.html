@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CourseHub — Online Course Registration</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <div class="brand">
+        <span class="brand-badge">CH</span>
+        <div>
+          <strong>CourseHub</strong>
+          <small>Online Course Registration</small>
+        </div>
+      </div>
+      <div class="nav-actions" id="nav-actions"></div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="pill">PYTHON FLASK · SQLITE · DATA STRUCTURES</span>
+      <h1>Elevate Your Skills with CourseHub</h1>
+      <p>Browse curated courses, reserve your seat atomically in SQLite, and manage enrollments in real time.</p>
+    </section>
+
+    <section class="toolbar">
+      <input type="search" id="search-input" placeholder="Search courses by title, code, or instructor..." />
+      <select id="sort-select">
+        <option value="title">Sort: Title (A-Z)</option>
+        <option value="fee">Sort: Fee</option>
+        <option value="seats">Sort: Available Seats</option>
+        <option value="code">Sort: Course Code</option>
+      </select>
+    </section>
+
+    <section id="course-grid" class="grid"></section>
+    <section id="portal-panel" class="panel"></section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

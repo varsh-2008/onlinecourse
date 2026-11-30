@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">CourseHub</string>
+    <string name="hero_badge">ONLINE COURSE REGISTRATION</string>
+    <string name="hero_title">Elevate Your Skills with CourseHub</string>
+    <string name="hero_subtitle">Browse curated courses, reserve your seat in real time, and track every enrollment in one unified portal.</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_my_courses">My Courses</string>
+    <string name="nav_admin">Admin</string>
+    <string name="nav_ds_lab">DS Lab</string>
+    <string name="cd_coursehub_logo">CourseHub logo</string>
+    <string name="cd_hero_banner">CourseHub online learning illustration</string>
+    <string name="cd_search_courses">Search courses</string>
+    <string name="cd_clear_search">Clear search query</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_logout">Sign out</string>
+</resources>

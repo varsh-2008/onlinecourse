@@ -1,0 +1,6 @@
+{
+  "name": "CourseHub",
+  "description": "Online Course Registration and Enrollment System with SQLite persistence, secure authentication, atomic seat locking, FIFO waitlists, activity stack, and interactive Data Structures lab.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
